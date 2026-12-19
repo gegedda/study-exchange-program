@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Notebook / OS junk
+.ipynb_checkpoints/
+__MACOSX/
+.DS_Store
+
+# LaTeX / editor
+*.aux
+.vscode/
+.idea/
